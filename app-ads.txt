@@ -162,3 +162,4 @@ rubiconproject.com, 15268, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 25060, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 28169, RESELLER, 0bfd66d529a55807
 spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
+google.com, pub-1345901379790179, DIRECT, f08c47fec0942fa0
